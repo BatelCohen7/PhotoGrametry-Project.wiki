@@ -22,7 +22,7 @@ Before you begin, ensure you have the following tools installed:
   Extract frames from video using the `run_video2images.py` script:
     ```bash
     python run_video2images.py video_path output_folder --overlap_threshold 0.2 --height_threshold 50
- Example:
+  Example:
    ```bash
    python run_video2images.py input_video.mp4 output_frames --overlap_threshold 0.2 --height_threshold 50
 
