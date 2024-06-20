@@ -1,5 +1,3 @@
-### Additional Resources Page
-```markdown
 # Additional Resources
 
 ## Research Papers
