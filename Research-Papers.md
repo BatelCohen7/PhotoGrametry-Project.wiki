@@ -1,4 +1,4 @@
-# Research PapersResearch Papers
+# Research Papers
 ## Paper 1
 - **Title:** Photogrammetry: An Overview
 - **Summary:** This paper provides a comprehensive overview of the principles and applications of photogrammetry, discussing its historical development and modern advancements.
