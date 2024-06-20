@@ -1,19 +1,21 @@
-# Photogrammetry Project: Ariel University, School of Computer Science
+# Photogrammetry Project
 
-## Welcome!
+Welcome to the Photogrammetry Project Wiki! This project focuses on the algorithms and implementation challenges of performing photogrammetry from a video. It is part of an undergraduate course at Ariel University, School of Computer Science.
 
-Welcome to the Photogrammetry Project WIKI! This project is part of the Ariel University, School of Computer Science curriculum, focusing on the algorithms and implementation challenges of photogrammetry from video footage.
+## Project Overview
+In this project, we aim to create a 3D model of Ariel University using photogrammetry techniques and drone footage. The project is divided into three main parts:
+
+1. **Research Survey**: Summarizing the overall field of photogrammetry, including research papers, leading companies, and open-source tools.
+2. **Video to Images and Model Creation**: Developing tools to extract images from videos and create 3D models.
+3. **Point Cloud Merging**: Merging multiple point clouds into a single, cohesive 3D model.
+
+This wiki provides detailed documentation on each part of the project, including getting started instructions, project workflow, and additional resources.
 
 ## Table of Contents
-- [Project Overview](#project-overview)
 - [Getting Started](#getting-started)
 - [Detailed Documentation](#detailed-documentation)
 - [Additional Resources](#additional-resources)
-
-## Project Overview
-This project is divided into three main parts:
-1. **Research Survey**: A study of photogrammetry including research papers, leading companies, and open-source tools.
-2. **Implementation**: Developing tools for image extraction from video and point cloud merging.
-3. **Validation and Testing**: Ensuring the reliability and efficacy of the developed tools using test videos.
-
-For detailed documentation, use the navigation links or visit the [Getting Started](./Getting-Started) page.
+- [Contact](#contact)
+- [Research Papers](#research-papers)
+- [Leading Companies](#leading-companies)
+- [Main Open-Source Tools](#main-open-source-tools)
