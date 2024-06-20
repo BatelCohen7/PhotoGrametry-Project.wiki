@@ -18,7 +18,6 @@ Before you begin, ensure you have the following tools installed:
      pip install -r requirements.txt
 
 ## Running the Project
-
 ### Video to Images
   Extract frames from video using the `run_video2images.py` script:
    ```bash
@@ -39,7 +38,6 @@ Before you begin, ensure you have the following tools installed:
   python run_images2model.py /path/to/baseDir /path/to/imgDir /path/to/binDir 100 runall
 
 ### Merging Point Clouds
-
  Merge point clouds using the `run_merge_clouds.py` script:
   ```bash
   python run_merge_clouds.py <point_cloud_1> <point_cloud_2> <output_path> [--color_pc1 <R,G,B>] [--color_pc2 <R,G,B>]
