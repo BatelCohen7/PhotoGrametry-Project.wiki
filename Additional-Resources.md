@@ -1,4 +1,3 @@
-
 ### Additional Resources Page
 
 ```markdown
