@@ -1,34 +1,41 @@
 # Getting Started
 
 ## Prerequisites
-- Python 3.7+
-- OpenCV
-- Numpy
-- Scikit-Image
-- tqdm
+Before you begin, ensure you have the following tools installed:
+- Python
+- Meshroom/AliceVision
+- MeshLab (Optional, for viewing PLY point files)
+- CloudCompare
 
 ## Installation
-1. **Clone the repository:**
+1. Clone the project repository:
    ```bash
-   git clone https://github.com/YourUsername/YourRepository.git
-2. **Navigate to the project directory:**
-   ```bash
-   cd YourRepository
-3. **Install the required packages:**
-   ```bash
-   pip install -r requirements.txt
+   git clone [https://github.com/tomergozlan/Photogrammetry]
+   cd [repository folder]
+2. Install the required Python libraries:
+    ```bash
+    pip install -r requirements.txt
 
-## Quick Start
-1. **Extract Frames from Video:**
-   ```bash
-   python video2images.py input_video.mp4 output_frames --overlap_threshold 0.2 --height_threshold 50
-2. **Create 3D Model from Images:**
-   ```bash
-   python run_images2model.py <baseDir> <imgDir> <binDir> <numImages> <runStep>
+## Running the Project
+### Video to Images
+Extract frames from video using the `run_video2images.py` script:
+ ```bash
+ python run_video2images.py video_path output_folder --overlap_threshold 0.2 --height_threshold 50
+Example:
+```bash
+python run_video2images.py input_video.mp4 output_frames --overlap_threshold 0.2 --height_threshold 50
 
-## Project Structure
-* video2images.py: Extracts frames from video optimized for photogrammetry.
-* run_images2model.py: Processes images to create 3D models using AliceVision.
-* merge_point_clouds.py: Merges two point clouds using CloudCompare CLI.
-
-For more detailed documentation, visit the Detailed Documentation page.
+### Images to Model
+Generate 3D models from images using the `run_images2model.py` script:
+```bash
+python run_images2model.py <baseDir> <imgDir> <binDir> <numImages> <runStep>
+Example:
+```bash
+python run_images2model.py /path/to/baseDir /path/to/imgDir /path/to/binDir 100 runall
+### Merging Point Clouds
+Merge point clouds using the `run_merge_clouds.py` script:
+```bash
+python run_merge_clouds.py <point_cloud_1> <point_cloud_2> <output_path> [--color_pc1 <R,G,B>] [--color_pc2 <R,G,B>]
+Example:
+```bash
+python run_merge_clouds.py model1.ply model2.ply merged_model.ply --color_pc1 255,0,0 --color_pc2 0,255,0
